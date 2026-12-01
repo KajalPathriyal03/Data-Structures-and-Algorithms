@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0881-boats-to-save-people) |
 | [0948-bag-of-tokens](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0948-bag-of-tokens) |
 | [1146-snapshot-array](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1146-snapshot-array) |
+| [1578-minimum-time-to-make-rope-colorful](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1578-minimum-time-to-make-rope-colorful) |
 ## Binary Search
 |  |
 | ------- |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0678-valid-parenthesis-string) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1143-longest-common-subsequence](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1143-longest-common-subsequence) |
+| [1578-minimum-time-to-make-rope-colorful](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1578-minimum-time-to-make-rope-colorful) |
 ## Linked List
 |  |
 | ------- |
@@ -210,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0678-valid-parenthesis-string) |
 | [1143-longest-common-subsequence](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1143-longest-common-subsequence) |
 | [1328-break-a-palindrome](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1328-break-a-palindrome) |
+| [1578-minimum-time-to-make-rope-colorful](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [4006-count-valid-prefixes](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/4006-count-valid-prefixes) |
 ## Math
 |  |
@@ -296,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0948-bag-of-tokens](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0948-bag-of-tokens) |
 | [0991-broken-calculator](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0991-broken-calculator) |
 | [1328-break-a-palindrome](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1328-break-a-palindrome) |
+| [1578-minimum-time-to-make-rope-colorful](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1578-minimum-time-to-make-rope-colorful) |
 ## Quicksort
 |  |
 | ------- |
