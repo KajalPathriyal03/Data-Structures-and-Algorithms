@@ -216,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0062-unique-paths) |
 | [0556-next-greater-element-iii](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0556-next-greater-element-iii) |
+| [0991-broken-calculator](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0991-broken-calculator) |
 ## Combinatorics
 |  |
 | ------- |
@@ -293,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0860-lemonade-change](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0881-boats-to-save-people) |
 | [0948-bag-of-tokens](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0948-bag-of-tokens) |
+| [0991-broken-calculator](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0991-broken-calculator) |
 | [1328-break-a-palindrome](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1328-break-a-palindrome) |
 ## Quicksort
 |  |
