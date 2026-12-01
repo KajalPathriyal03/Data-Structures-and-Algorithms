@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0622-design-circular-queue](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0622-design-circular-queue) |
 | [0733-flood-fill](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0733-flood-fill) |
 | [0860-lemonade-change](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0860-lemonade-change) |
+| [0881-boats-to-save-people](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0881-boats-to-save-people) |
 | [0948-bag-of-tokens](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0948-bag-of-tokens) |
 | [1146-snapshot-array](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1146-snapshot-array) |
 ## Binary Search
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0295-find-median-from-data-stream](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0295-find-median-from-data-stream) |
 | [0455-assign-cookies](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0455-assign-cookies) |
 | [0556-next-greater-element-iii](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0556-next-greater-element-iii) |
+| [0881-boats-to-save-people](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0881-boats-to-save-people) |
 | [0948-bag-of-tokens](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0948-bag-of-tokens) |
 ## Design
 |  |
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0295-find-median-from-data-stream](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0295-find-median-from-data-stream) |
 | [0435-non-overlapping-intervals](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0455-assign-cookies) |
+| [0881-boats-to-save-people](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0881-boats-to-save-people) |
 | [0948-bag-of-tokens](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0948-bag-of-tokens) |
 ## Heap (Priority Queue)
 |  |
@@ -287,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0455-assign-cookies) |
 | [0678-valid-parenthesis-string](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0678-valid-parenthesis-string) |
 | [0860-lemonade-change](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0860-lemonade-change) |
+| [0881-boats-to-save-people](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0881-boats-to-save-people) |
 | [0948-bag-of-tokens](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0948-bag-of-tokens) |
 ## Quicksort
 |  |
@@ -300,4 +304,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [4006-count-valid-prefixes](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/4006-count-valid-prefixes) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
