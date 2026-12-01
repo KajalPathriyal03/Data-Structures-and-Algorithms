@@ -209,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0556-next-greater-element-iii](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0556-next-greater-element-iii) |
 | [0678-valid-parenthesis-string](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0678-valid-parenthesis-string) |
 | [1143-longest-common-subsequence](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1143-longest-common-subsequence) |
+| [1328-break-a-palindrome](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1328-break-a-palindrome) |
 | [4006-count-valid-prefixes](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/4006-count-valid-prefixes) |
 ## Math
 |  |
@@ -292,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0860-lemonade-change](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0881-boats-to-save-people) |
 | [0948-bag-of-tokens](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0948-bag-of-tokens) |
+| [1328-break-a-palindrome](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1328-break-a-palindrome) |
 ## Quicksort
 |  |
 | ------- |
