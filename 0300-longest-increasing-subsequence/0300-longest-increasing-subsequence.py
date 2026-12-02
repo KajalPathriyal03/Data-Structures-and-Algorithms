@@ -1,28 +1,33 @@
-import bisect
-
+from bisect import bisect_left
 class Solution:
-    def lower_bound(self, nums, ele):
-        l, r=0, len(nums)-1
-        ans = -1
-        while l<=r:
-            mid=(l+r)//2
-            if nums[mid]>=ele:
+    def lowerBound(self, num, nums):
+        i, j=0, len(nums)-1
+        ans = len(nums)
+        while i<=j:
+            mid=(i+j)//2
+            if nums[mid]>=num:
                 ans = mid 
-                r=mid-1
+                j=mid-1
             else:
-                l=mid+1
-        if ans==-1:
-            return len(nums)
-        return ans 
+                i=mid+1
+        return ans  
 
-    def lengthOfLIS(self, nums: List[int]) -> int:
-        arr=[]
-        for ele in nums:
-            ind = self.lower_bound(arr, ele)
-            # print(ele, ind)
-            if ind == len(arr):
-                arr.append(ele)
+
+    def lengthOfLIS(self, nums: list[int]) -> int:
+        ans = []
+        if not nums:
+            return 0
+        ans.append(nums[0])
+        for i in range(1, len(nums)):
+            # ind = bisect_left(ans,nums[i])
+            # print(ind, nums[i], ans)
+            ind = self.lowerBound(nums[i], ans)
+            if ind==len(ans):
+                ans.append(nums[i])
             else:
-                arr[ind]=ele 
-        return len(arr) 
+                ans[ind]=nums[i]
+
+        return len(ans)
+
+
         
