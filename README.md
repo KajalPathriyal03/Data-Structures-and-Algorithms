@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0678-valid-parenthesis-string) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1143-longest-common-subsequence](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1143-longest-common-subsequence) |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1911-maximum-alternating-subsequence-sum) |
 ## Linked List
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0556-next-greater-element-iii](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0556-next-greater-element-iii) |
 | [0678-valid-parenthesis-string](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0678-valid-parenthesis-string) |
 | [1143-longest-common-subsequence](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1143-longest-common-subsequence) |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1328-break-a-palindrome](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1328-break-a-palindrome) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [4006-count-valid-prefixes](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/4006-count-valid-prefixes) |
