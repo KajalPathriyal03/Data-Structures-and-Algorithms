@@ -1,24 +1,24 @@
 class Solution:
-    def dfs(self, i,j, w1, w2):
-        if j==len(w2):
-            return len(w1)-i
-        if i>=len(w1):
-            return len(w2)-j
-        if (i, j) in self.dp:
+    def rec(self, i, j, word1, word2):
+        if i>=len(word1):
+            return len(word2)-j
+        if j>=len(word2):
+            return len(word1)-i
+        if (i,j ) in self.dp:
             return self.dp[(i, j)]
-        ans = float('inf')
-        if w1[i]==w2[j]:
-            ans=self.dfs(i+1, j+1, w1, w2)
+        ans=0
+        if word1[i]==word2[j]:
+            ans=self.rec(i+1,j+1, word1, word2)
         else:
-            o1=self.dfs(i+1, j+1, w1, w2)
-            o2=self.dfs(i+1, j, w1, w2)
-            o3=self.dfs(i, j+1, w1, w2)
-            ans = min(ans, 1+min(o1, o2, o3))
+            insert=self.rec(i, j+1, word1, word2)
+            delete=self.rec(i+1, j, word1, word2)
+            replace=self.rec(i+1, j+1, word1, word2)
+            ans=1+min(insert, delete, replace)
         self.dp[(i, j)]= ans 
         return self.dp[(i, j)]
 
     def minDistance(self, word1: str, word2: str) -> int:
         self.dp={}
-        return  self. dfs(0, 0, word1, word2)
-
+        ans=self.rec(0,0, word1,word2)
+        return ans 
         
