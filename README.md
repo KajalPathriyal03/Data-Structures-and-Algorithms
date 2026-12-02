@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0005-longest-palindromic-substring) |
 | [0062-unique-paths](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0064-minimum-path-sum) |
 | [0072-edit-distance](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0072-edit-distance) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0005-longest-palindromic-substring) |
 | [0061-rotate-list](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0142-linked-list-cycle-ii) |
@@ -210,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0005-longest-palindromic-substring) |
 | [0071-simplify-path](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0072-edit-distance) |
 | [0079-word-search](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0079-word-search) |
@@ -334,4 +337,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0300-longest-increasing-subsequence) |
 | [0646-maximum-length-of-pair-chain](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0646-maximum-length-of-pair-chain) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
