@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0948-bag-of-tokens](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0948-bag-of-tokens) |
 | [1146-snapshot-array](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1146-snapshot-array) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1578-minimum-time-to-make-rope-colorful) |
+| [1911-maximum-alternating-subsequence-sum](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1911-maximum-alternating-subsequence-sum) |
 ## Binary Search
 |  |
 | ------- |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0787-cheapest-flights-within-k-stops](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1143-longest-common-subsequence](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1143-longest-common-subsequence) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1578-minimum-time-to-make-rope-colorful) |
+| [1911-maximum-alternating-subsequence-sum](https://github.com/KajalPathriyal03/Data-Structures-and-Algorithms/tree/master/1911-maximum-alternating-subsequence-sum) |
 ## Linked List
 |  |
 | ------- |
